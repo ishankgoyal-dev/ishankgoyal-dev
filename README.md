@@ -63,7 +63,7 @@ I'm **Ishank Goyal**, a **Bachelor of Computer Applications (`BCA_NEW`)** studen
 ### Education
 
 - **Indira Gandhi National Open University (IGNOU)** — Bachelor of Computer Applications (`BCA_NEW`) *(Currently Pursuing, 2025 – 2028)*
-- **Board of School Education Haryana (HBSE)** — Senior Secondary (Class 12) *(2026)*
+- **Board of School Education Haryana (HBSE)** — Senior Secondary (Class 12) *(2025)*
 - **Central Board of Secondary Education (CBSE)** — Secondary (Class 10) *(2023)*
 - **Friends Computer Education, New Delhi** — ADCA (Advance Diploma in Computer Education, *May 2018 – May 2019 · Grade B, 85%*)
 
