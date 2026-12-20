@@ -9,8 +9,8 @@
   <a href="mailto:goyalishu173@gmail.com">
     <img src="https://img.shields.io/badge/Email-goyalishu173%40gmail.com-9B5CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/goyalishu123/ishank-goyal-portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Source%20Code-3B82F6?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Portfolio Source Code" />
+  <a href="https://ishank-goyal-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@ I'm **Ishank Goyal**, a **Bachelor of Computer Applications (`BCA_NEW`)** studen
 
 | Project | Focus | Stack | Highlights |
 | --- | --- | --- | --- |
-| **[Personal Portfolio Website](https://github.com/goyalishu123/ishank-goyal-portfolio)** | Full-Stack Web App | Next.js 16 · TypeScript · Tailwind CSS v4 · Framer Motion | Dark/light theme, `/projects/[slug]` case studies, live GitHub REST API, inline PDF resume viewer & download, validated contact API with spam protection & SEO metadata |
+| **[Personal Portfolio Website](https://ishank-goyal-portfolio.vercel.app)** ([Code](https://github.com/goyalishu123/ishank-goyal-portfolio)) | Full-Stack Web App | Next.js 16 · TypeScript · Tailwind CSS v4 · Framer Motion | Dark/light theme, `/projects/[slug]` case studies, live GitHub REST API, inline PDF resume viewer & download, validated contact API with spam protection & SEO metadata |
 | **[Security Log Analyzer](https://github.com/goyalishu123/security-log-analyzer)** | Cybersecurity · Log Analysis | Python 3 · Regex · JSON · unittest | Defensive auth log parser summarizing failed/successful logins, handling malformed lines, flagging repeated failures per IP, with optional `--json` export (tested on synthetic RFC 5737 logs) |
 | **[Password Strength Checker](https://github.com/goyalishu123/password-strength-checker)** | Cybersecurity · CLI Utility | Python 3 · getpass · Regex · unittest | Offline, privacy-first evaluator with hidden input (zero storage or network calls), 0–100 score, pool-entropy estimate, weak-pattern detection, and 4 passing unit tests |
 | **[Python File Organizer CLI](https://github.com/goyalishu123/python-file-organizer-cli)** | Python · Automation | Python 3 · pathlib · argparse · unittest | Zero-dependency CLI sorting files into 7 category folders, safe dry-run previews by default, collision-safe renaming, dotfiles skipped, and 4 passing unit tests |
@@ -73,5 +73,6 @@ I'm **Ishank Goyal**, a **Bachelor of Computer Applications (`BCA_NEW`)** studen
 
 Always happy to connect with developers, mentors, and recruiters regarding internships, entry-level IT roles, or beginner-friendly collaborations.
 
+- Portfolio: [ishank-goyal-portfolio.vercel.app](https://ishank-goyal-portfolio.vercel.app)
 - LinkedIn: [linkedin.com/in/ishank-goyal-485044215](https://www.linkedin.com/in/ishank-goyal-485044215)
 - Email: [goyalishu173@gmail.com](mailto:goyalishu173@gmail.com)
