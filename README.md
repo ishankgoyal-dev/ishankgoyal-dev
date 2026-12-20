@@ -18,11 +18,11 @@
 
 ### About Me
 
-I'm **Ishank Goyal**, a **Bachelor of Computer Applications (BCA)** student at **IGNOU**, based in **Faridabad, Haryana, India**. I enjoy building practical **Python CLI utilities**, studying **defensive cybersecurity fundamentals**, and creating clean web experiences.
+I'm **Ishank Goyal**, a **Bachelor of Computer Applications (`BCA_NEW`)** student at **IGNOU**, based in **Faridabad, Haryana, India**. I enjoy building practical **Python CLI utilities**, studying **defensive cybersecurity fundamentals**, and creating clean web experiences.
 
-- Currently pursuing **BCA** at **IGNOU** (2025 – 2028)
+- Currently pursuing **`BCA_NEW`** at **IGNOU** (2025 – 2028)
 - Focused on **zero-dependency Python 3 scripting**, **automated testing (`unittest`)**, and **security hygiene**
-- Holding an **ADCA** one-year computer applications diploma (Grade B, 85%)
+- Holding an **ADCA — Advance Diploma in Computer Education** (1-Year Diploma, Grade B, 85%)
 - Open to **Python Developer / Cybersecurity / Software Development internships** and **entry-level IT roles**
 
 ---
@@ -62,8 +62,10 @@ I'm **Ishank Goyal**, a **Bachelor of Computer Applications (BCA)** student at *
 
 ### Education
 
-- **Indira Gandhi National Open University (IGNOU)** — Bachelor of Computer Applications (BCA) *(Jul 2025 – Jul 2028, Currently Pursuing)*
-- **Friends Computer Education, New Delhi** — ADCA (1-Year Diploma, *May 2018 – May 2019 · Grade B, 85%*)
+- **Indira Gandhi National Open University (IGNOU)** — Bachelor of Computer Applications (`BCA_NEW`) *(Currently Pursuing, 2025 – 2028)*
+- **Board of School Education Haryana (HBSE)** — Senior Secondary (Class 12) *(2026)*
+- **Central Board of Secondary Education (CBSE)** — Secondary (Class 10) *(2023)*
+- **Friends Computer Education, New Delhi** — ADCA (Advance Diploma in Computer Education, *May 2018 – May 2019 · Grade B, 85%*)
 
 ---
 
